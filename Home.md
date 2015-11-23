@@ -30,10 +30,15 @@ Example:
 
 # Logical operators
 ## Not
-![expression]
+`![expression]`
+
+Example:
+```
+!("header.X-Hub-Signature" ~= ".{32}")
+```
 
 ## And
-[expression] && [expression] [... && [expression]]
+`[expression] && [expression] [... && [expression]]`
 
 ## Or
-[expression] || [expression] [... || [expression]]
+`[expression] || [expression] [... || [expression]]`
