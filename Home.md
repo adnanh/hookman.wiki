@@ -30,7 +30,7 @@ Example:
 
 # Logical operators
 ## Not
-`![expression]`
+`!([expression])`
 
 Example:
 ```
